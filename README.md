@@ -2,7 +2,7 @@
 
 A simple, GUI-free tool to download osu! beatmapsets directly by their **beatmapset ID**, using the [osu.direct](https://osu.direct) mirror API.
 
-> Note [!NOTE]
+> [!NOTE]
 > **You can use it if bancho server to slow or if you want**
 
 ---
