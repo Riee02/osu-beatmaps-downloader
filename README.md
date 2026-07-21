@@ -23,7 +23,8 @@ No login, no browser required — just the ID and a double-click.
 | `beatmapsapi.bat` | Launcher — double-click this to run the tool |
 | `BeatmapsApi.py` | Python script that handles the actual downloading |
 
-Both files must be kept in the **same folder**. You can place that folder anywhere (Desktop, USB drive, etc.) — it will still work.
+> [!NOTE]
+> **Both files must be kept in the **same folder**. You can place that folder anywhere (Desktop, USB drive, etc.) — it will still work.**
 
 ---
 
